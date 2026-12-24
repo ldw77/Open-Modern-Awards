@@ -7,3 +7,13 @@ license: Apache-2.0
 authors:
   - family-names: Wagner
     given-names: Liam
+    orcid: "https://orcid.org/0000-0003-1297-5801"
+version: 1.0.0
+date-released: 2026-12-24
+repository-code: "https://github.com/ldw77/Open-Modern-Awards"
+keywords:
+  - modern awards
+  - Australia
+  - overtime
+  - payroll
+  - rules as code
