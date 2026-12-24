@@ -126,6 +126,22 @@ Twelve Retail cases have answers written from the award before the checker was r
 
 Review by a payroll or workplace-law specialist is the most useful contribution anyone could make. The [contributor guide](CONTRIBUTING.md) explains how to report a wrong result.
 
+## Cite this project
+
+> Wagner, L. (2026). *Open Modern Awards* (Version 1.0.0) [Computer software]. https://github.com/ldw77/Open-Modern-Awards
+
+```bibtex
+@software{wagner_open_modern_awards_2026,
+  author  = {Wagner, Liam},
+  title   = {{Open Modern Awards}},
+  year    = {2026},
+  version = {1.0.0},
+  url     = {https://github.com/ldw77/Open-Modern-Awards}
+}
+```
+
+Author ORCID: [0000-0003-1297-5801](https://orcid.org/0000-0003-1297-5801). The same details are in [CITATION.cff](CITATION.cff). If you use the award text itself, cite the award separately.
+
 ## Licence
 
 Code is under the [Apache License 2.0](LICENSE). The project's own documents, labels and test cases are under [CC BY 4.0](LICENSE-CC-BY-4.0.txt). Neither covers award text. See the [notice](NOTICE.md).
