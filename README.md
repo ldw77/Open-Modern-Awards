@@ -16,6 +16,30 @@ The pay tests leave out casual, part-time and junior employees, shiftwork, publi
 
 The name describes the aim. The project does not cover every award.
 
+## How it works
+
+There are two separate paths. Reading an award does not create pay rules. Those were prepared separately for each of the four awards, and tests compare the stored rates with the award pages.
+
+```mermaid
+flowchart TB
+    subgraph reading["Reading awards"]
+        direction LR
+        site["Fair Work Ombudsman's<br/>award pages"] -->|download_pinned.py<br/>download_awards.py| pages["Your copies<br/>awards/"]
+        pages -->|direct_ingest.py| passages["Labelled passages"]
+        passages --> book["Readable rulebook<br/>rulebook.md"]
+        passages --> ruleset["Labelled ruleset<br/>ruleset.json"]
+        passages --> database["Search database<br/>awards.sqlite"]
+    end
+    subgraph pay["Testing pay"]
+        direction LR
+        rules["Overtime rules and rates<br/>SQL files in pilots/"] --> engine["Pay calculation<br/>run.py and calculate.sql"]
+        facts["Facts about<br/>one shift"] --> engine
+        engine --> result["Amount and<br/>clause links"]
+        engine --> reason["Reason, if no<br/>amount is given"]
+    end
+    reading -.->|tests compare the stored rates| pay
+```
+
 ## Try a pay test
 
 You need Python 3.10 or later and nothing else. This works straight after download.
