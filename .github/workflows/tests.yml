@@ -1,0 +1,48 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.10", "3.14"]
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Show versions
+        run: python -c "import sqlite3, sys; print(sys.version, 'SQLite', sqlite3.sqlite_version)"
+      # No award pages are downloaded here, so the four tests that need them are skipped.
+      - name: Ingestion and labels
+        run: python -m unittest
+      - name: Clerks overtime
+        run: python -m unittest discover -s pilots/clerks_overtime
+      - name: Fast Food overtime
+        run: python -m unittest discover -s pilots/fast_food_overtime
+      - name: Hospitality overtime
+        run: python -m unittest discover -s pilots/hospitality_overtime
+      - name: Shared overtime
+        run: python -m unittest discover -s pilots/shared_overtime
+      - name: Shared overtime v2
+        run: python -m unittest discover -s pilots/shared_overtime/v2
+      - name: Retail validation cases
+        run: python pilots/shared_overtime/validation/retail-v1/check.py
+      - name: Worked examples
+        run: python pilots/shared_overtime/run.py

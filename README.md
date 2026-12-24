@@ -36,6 +36,8 @@ This repository holds no award text. The [notice](NOTICE.md) explains why. Fetch
 | `py download_awards.py` | Fetches every current award. These may be newer than the pinned editions. |
 | `py award_labels.py` | Checks the copies you have against the published hashes. |
 
+**If a download stops with "The site may be offline":** the Ombudsman's sites close at times, and the scripts cannot fetch pages until they reopen. Open the [award list](https://awards.fairwork.gov.au/sitemap.xml) in a browser. If you see an offline notice, try again later. Pages you already have are kept. The pay tests above work without any downloads.
+
 ## Label the passages
 
 ```powershell
@@ -90,13 +92,15 @@ py -m unittest discover -s pilots/shared_overtime/v2
 py pilots/shared_overtime/validation/retail-v1/check.py
 ```
 
+GitHub runs these after every change, on Windows and Linux.
+
 Four tests compare the stored rates with the award pages. They are skipped until you run `download_pinned.py`.
 
 ## How the pay results were checked
 
 Twelve Retail cases have answers written from the award before the checker was run. A separate AI reviewer, shown the cases and the award but not the answers, reached the same amount wherever the engine gave one. It also found a gap in one case, which version 2 fixes. [Cases, answers and review](pilots/shared_overtime/validation/retail-v1/README.md)
 
-Review by a payroll or workplace-law specialist is the most useful contribution anyone could make.
+Review by a payroll or workplace-law specialist is the most useful contribution anyone could make. The [contributor guide](CONTRIBUTING.md) explains how to report a wrong result.
 
 ## Licence
 
