@@ -1,0 +1,85 @@
+{
+  "award_code": "MA000004",
+  "classification": "Retail Employee Level 1",
+  "work_date": "2026-07-10",
+  "pay_period_start": "2026-07-06",
+  "pay_period_end": "2026-07-12",
+  "covered": true,
+  "scope_confirmed": true,
+  "public_holiday": false,
+  "roster_status": "ordinary",
+  "prior_overtime_minutes": 0,
+  "ordinary_minutes_worked_before": 0,
+  "ordinary_minutes_remaining": 90,
+  "extended_ordinary_day": false,
+  "newsagency": false,
+  "video_shop": false,
+  "extended_trading": false,
+  "roster_condition_intervals": [],
+  "work_start_minute": 600,
+  "interval_paid_minutes": 30,
+  "retail_rest_roster": {
+    "cycle_start": "2026-07-06",
+    "first_week": {
+      "week_start": "2026-07-06",
+      "paid_intervals": [
+        {
+          "weekday": 1,
+          "start_minute": 540,
+          "end_minute": 660
+        },
+        {
+          "weekday": 3,
+          "start_minute": 540,
+          "end_minute": 660
+        },
+        {
+          "weekday": 5,
+          "start_minute": 540,
+          "end_minute": 660
+        },
+        {
+          "weekday": 6,
+          "start_minute": 540,
+          "end_minute": 660
+        },
+        {
+          "weekday": 7,
+          "start_minute": 540,
+          "end_minute": 660
+        }
+      ]
+    },
+    "second_week": {
+      "week_start": "2026-07-13",
+      "paid_intervals": [
+        {
+          "weekday": 1,
+          "start_minute": 540,
+          "end_minute": 660
+        },
+        {
+          "weekday": 3,
+          "start_minute": 540,
+          "end_minute": 660
+        },
+        {
+          "weekday": 5,
+          "start_minute": 540,
+          "end_minute": 660
+        },
+        {
+          "weekday": 6,
+          "start_minute": 540,
+          "end_minute": 660
+        },
+        {
+          "weekday": 7,
+          "start_minute": 540,
+          "end_minute": 660
+        }
+      ]
+    },
+    "agreement": false
+  }
+}

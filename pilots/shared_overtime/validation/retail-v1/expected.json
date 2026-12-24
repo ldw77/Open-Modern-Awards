@@ -1,0 +1,337 @@
+{
+  "authorship": "Source-derived provisional answers written by the implementation agent before running this fixture set. Independent reviewer not yet assigned.",
+  "cases": [
+    {
+      "id": "R01",
+      "reason": "The permanent change satisfies the stated notice condition. The worked hour falls within the ordinary span and remaining ordinary balance.",
+      "source_blocks": [
+        "P000449",
+        "P000727"
+      ],
+      "status": "no_pilot_trigger",
+      "total_cents": 0,
+      "ranges": [],
+      "bands": [],
+      "support": []
+    },
+    {
+      "id": "R02",
+      "reason": "The stated agreement satisfies the timing in clause 15.9(d). The emergency excludes the special one-off overtime provision.",
+      "source_blocks": [
+        "P000446",
+        "P000452",
+        "P000453"
+      ],
+      "status": "no_pilot_trigger",
+      "total_cents": 0,
+      "ranges": [],
+      "bands": [],
+      "support": []
+    },
+    {
+      "id": "R03",
+      "reason": "Ten minutes are before Saturday’s 7 am start. The published Level 2 first-band hourly rate is $42.68.",
+      "source_blocks": [
+        "P000373",
+        "P000727",
+        "P000738",
+        "P001314"
+      ],
+      "status": "payable",
+      "total_cents": 711,
+      "ranges": [
+        {
+          "item": "ii",
+          "start": 410,
+          "end": 420
+        }
+      ],
+      "bands": [
+        {
+          "minutes": 10,
+          "percent": 150,
+          "cents_per_hour": 4268,
+          "line_cents": 711,
+          "rate_block": "P001314",
+          "band_block": "P000738"
+        }
+      ],
+      "support": [
+        "P000373"
+      ]
+    },
+    {
+      "id": "R04",
+      "reason": "The newsagency span begins at 5 am, leaving five minutes before the span.",
+      "source_blocks": [
+        "P000373",
+        "P000376",
+        "P000727",
+        "P000738",
+        "P001313"
+      ],
+      "status": "payable",
+      "total_cents": 348,
+      "ranges": [
+        {
+          "item": "ii",
+          "start": 295,
+          "end": 300
+        }
+      ],
+      "bands": [
+        {
+          "minutes": 5,
+          "percent": 150,
+          "cents_per_hour": 4172,
+          "line_cents": 348,
+          "rate_block": "P001313",
+          "band_block": "P000738"
+        }
+      ],
+      "support": [
+        "P000373",
+        "P000376"
+      ]
+    },
+    {
+      "id": "R05",
+      "reason": "The Sunday extension ends at 11 pm. The final 15 minutes use the published Sunday overtime rate of $55.62 per hour.",
+      "source_blocks": [
+        "P000374",
+        "P000379",
+        "P000727",
+        "P000740",
+        "P001313"
+      ],
+      "status": "payable",
+      "total_cents": 1391,
+      "ranges": [
+        {
+          "item": "ii",
+          "start": 1380,
+          "end": 1395
+        }
+      ],
+      "bands": [
+        {
+          "minutes": 15,
+          "percent": 200,
+          "cents_per_hour": 5562,
+          "line_cents": 1391,
+          "rate_block": "P001313",
+          "band_block": "P000740"
+        }
+      ],
+      "support": [
+        "P000374",
+        "P000379"
+      ]
+    },
+    {
+      "id": "R06",
+      "reason": "Before-span time runs to 7 am and the one-off extra time to 7:10 am, overlapping for ten minutes. The 20 ordinary minutes run from 7:10 to 7:30 am. The two payable windows total 55 minutes.",
+      "source_blocks": [
+        "P000372",
+        "P000452",
+        "P000453",
+        "P000727",
+        "P000738",
+        "P001313"
+      ],
+      "status": "payable",
+      "total_cents": 3824,
+      "ranges": [
+        {
+          "item": "i",
+          "start": 450,
+          "end": 480
+        },
+        {
+          "item": "ii",
+          "start": 405,
+          "end": 420
+        },
+        {
+          "item": "iii",
+          "start": 410,
+          "end": 430
+        }
+      ],
+      "bands": [
+        {
+          "minutes": 55,
+          "percent": 150,
+          "cents_per_hour": 4172,
+          "line_cents": 3824,
+          "rate_block": "P001313",
+          "band_block": "P000738"
+        }
+      ],
+      "support": [
+        "P000372",
+        "P000452"
+      ]
+    },
+    {
+      "id": "R07",
+      "reason": "All three minutes exceed the nine-hour cap. The first minute completes the initial 180-minute overtime band; the last two use 200%.",
+      "source_blocks": [
+        "P000381",
+        "P000727",
+        "P000738",
+        "P000739",
+        "P001313"
+      ],
+      "status": "payable",
+      "total_cents": 255,
+      "ranges": [
+        {
+          "item": "iii",
+          "start": 1170,
+          "end": 1173
+        }
+      ],
+      "bands": [
+        {
+          "minutes": 1,
+          "percent": 150,
+          "cents_per_hour": 4172,
+          "line_cents": 70,
+          "rate_block": "P001313",
+          "band_block": "P000738"
+        },
+        {
+          "minutes": 2,
+          "percent": 200,
+          "cents_per_hour": 5562,
+          "line_cents": 185,
+          "rate_block": "P001313",
+          "band_block": "P000739"
+        }
+      ],
+      "support": [
+        "P000381"
+      ]
+    },
+    {
+      "id": "R08",
+      "reason": "The first minute completes 11 ordinary hours. The last two minutes exceed the cap.",
+      "source_blocks": [
+        "P000382",
+        "P000727",
+        "P000738",
+        "P001313"
+      ],
+      "status": "payable",
+      "total_cents": 139,
+      "ranges": [
+        {
+          "item": "iii",
+          "start": 1146,
+          "end": 1148
+        }
+      ],
+      "bands": [
+        {
+          "minutes": 2,
+          "percent": 150,
+          "cents_per_hour": 4172,
+          "line_cents": 139,
+          "rate_block": "P001313",
+          "band_block": "P000738"
+        }
+      ],
+      "support": [
+        "P000382"
+      ]
+    },
+    {
+      "id": "R09",
+      "reason": "The six-day exception needs the other week to have four days or fewer. Price the confirmed affected minutes at the published Level 7 Sunday rate.",
+      "source_blocks": [
+        "P000421",
+        "P000423",
+        "P000727",
+        "P000740",
+        "P001319"
+      ],
+      "status": "payable",
+      "total_cents": 3267,
+      "ranges": [
+        {
+          "item": "iii",
+          "start": 600,
+          "end": 630
+        }
+      ],
+      "bands": [
+        {
+          "minutes": 30,
+          "percent": 200,
+          "cents_per_hour": 6534,
+          "line_cents": 3267,
+          "rate_block": "P001319",
+          "band_block": "P000740"
+        }
+      ],
+      "support": [
+        "P000421"
+      ]
+    },
+    {
+      "id": "R10",
+      "reason": "The pilot requires an explicit roster review before publishing a price. The missing review does not establish zero entitlement.",
+      "source_blocks": [
+        "P000372",
+        "P000727"
+      ],
+      "status": "missing_roster_facts",
+      "total_cents": null,
+      "ranges": [],
+      "bands": [],
+      "support": []
+    },
+    {
+      "id": "R11",
+      "reason": "The award has a public-holiday overtime row, but this synthetic scenario is excluded by the pilot.",
+      "source_blocks": [
+        "P000741"
+      ],
+      "status": "outside_pilot",
+      "total_cents": null,
+      "ranges": [],
+      "bands": [],
+      "support": []
+    },
+    {
+      "id": "R12",
+      "reason": "The final 17 minutes alone exceed the ordinary hours of work and use the Level 3 first-band rate.",
+      "source_blocks": [
+        "P000727",
+        "P000738",
+        "P001315"
+      ],
+      "status": "payable",
+      "total_cents": 1228,
+      "ranges": [
+        {
+          "item": "i",
+          "start": 940,
+          "end": 957
+        }
+      ],
+      "bands": [
+        {
+          "minutes": 17,
+          "percent": 150,
+          "cents_per_hour": 4334,
+          "line_cents": 1228,
+          "rate_block": "P001315",
+          "band_block": "P000738"
+        }
+      ],
+      "support": []
+    }
+  ]
+}

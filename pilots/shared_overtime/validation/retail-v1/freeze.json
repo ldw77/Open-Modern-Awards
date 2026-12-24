@@ -1,0 +1,23 @@
+{
+  "version": "retail-v1",
+  "release_note": "run.py now uses staged_query.py so that the frozen query runs on SQLite 3.55. The query, seeds, scenarios, expected answers and controls are byte-identical to the original freeze.",
+  "original_run_sha256": "15e87af5453729edfaa7106564c6cdfe2b56550e99007d5acf6782619af3bba3",
+  "source_sha256": "11c49ea0ae9de4a03a945d1e0ca68d9179301b43b459e1bfc72e33ff6b14fe02",
+  "files": {
+    "pilots/clerks_overtime/schema.sql": "815d3dc3ed7a12ff0775b450dca4da5e67d0655a5c303636e64bca9adc190917",
+    "pilots/clerks_overtime/clerks_seed.sql": "0af7e9ae21c57ddfa43c8487e1853c1b6cc500d58c1f2c8ce679d9bea3a5e4ab",
+    "pilots/fast_food_overtime/extensions.sql": "c67f90f96695d975655b18f274ef55506c6a425f18d29f0579eaa072947c9b58",
+    "pilots/fast_food_overtime/fast_food_seed.sql": "dcde249cbe9105ce0712166854c0f801c5646f1f5dbcf03ba63f1b786798bd51",
+    "pilots/hospitality_overtime/extensions.sql": "bc80d2a9a95c58c31e951875536a344dd6eeda6dc3897b06bbfd00dd61cf4857",
+    "pilots/hospitality_overtime/hospitality_seed.sql": "84d58014d6e82dd495f89851b7f23266871c92b323c6929a82a95a6ed0cfdfa5",
+    "pilots/shared_overtime/profiles.sql": "59c2fe67a36b4fcdd4eb22751919f00ff54da621e3b2552b3d21d214aca5b35f",
+    "pilots/shared_overtime/retail_seed.sql": "cb8e475fdb3564f94187a1ba03f2248e781726319f868af1ea6a150c90b44f46",
+    "pilots/shared_overtime/calculate.sql": "d05bcf7534e9e2d75b9124e44d664f0bfa841456327cd014990509247319b2b0",
+    "pilots/shared_overtime/run.py": "30b636b334da2607c965f5f577b6d0f02c6aed7b7d6023773cc98c7847a363ec",
+    "pilots/shared_overtime/validation/retail-v1/scenarios.json": "128b25368a1648cde6923e8f1236c3a81e87319fc24be4c56a46dd62a0a245e2",
+    "pilots/shared_overtime/validation/retail-v1/expected.json": "b56c31489553a0738197d4c1e754acc81d2ce638ad6a7894096173652d3a2367",
+    "pilots/shared_overtime/validation/retail-v1/controls.json": "cef74c4216b246ac1775ecb3d4c43dbe989ab6581a0edc97b7312beb1682d29b",
+    "pilots/shared_overtime/staged_query.py": "d8008f39a0e8bcab1cfd536ad7e35ae5e2a67a3b44aac54db102bb65b05c5fcd",
+    "labels/MA000004-665e7c6c-0fe8-f111-84e9-7c1e52623efc.json": "5920df4fd477906e5695b7ab46c6ace677923a0d162e856c5fd1a1ea8a61b5b7"
+  }
+}

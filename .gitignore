@@ -1,0 +1,7 @@
+# Award text belongs to the Commonwealth. Download your own copies.
+/awards/
+/rulesets/
+/.work/
+__pycache__/
+*.py[cod]
+.venv/

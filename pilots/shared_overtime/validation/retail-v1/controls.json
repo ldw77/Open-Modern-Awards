@@ -1,0 +1,101 @@
+[
+  {
+    "id": "Clerks",
+    "input": {
+      "award_code": "MA000002",
+      "classification": "Level 1—Year 1",
+      "work_date": "2026-07-10",
+      "pay_period_start": "2026-07-06",
+      "pay_period_end": "2026-07-12",
+      "covered": 1,
+      "scope_confirmed": 1,
+      "public_holiday": 0,
+      "roster_status": "ordinary",
+      "employer_directed": 1,
+      "interval_paid_minutes": 150,
+      "paid_work_minutes_before": 600,
+      "weekly_overtime_total_minutes": 150
+    },
+    "expected": {
+      "status": "payable",
+      "total_cents": 10789,
+      "band_minutes": [
+        120,
+        30
+      ],
+      "evidence_blocks": [
+        "P000581",
+        "P000588",
+        "P000595",
+        "P000596",
+        "P001227"
+      ]
+    }
+  },
+  {
+    "id": "Fast Food",
+    "input": {
+      "award_code": "MA000003",
+      "classification": "Fast food employee level 1",
+      "work_date": "2026-07-10",
+      "pay_period_start": "2026-07-06",
+      "pay_period_end": "2026-07-12",
+      "covered": 1,
+      "scope_confirmed": 1,
+      "public_holiday": 0,
+      "roster_status": "ordinary",
+      "interval_paid_minutes": 150,
+      "paid_work_minutes_before": 450,
+      "prior_overtime_minutes": 0,
+      "work_start_minute": 1020,
+      "roster_start_minute": 540,
+      "roster_finish_minute": 1020
+    },
+    "expected": {
+      "status": "payable",
+      "total_cents": 11125,
+      "band_minutes": [
+        120,
+        30
+      ],
+      "evidence_blocks": [
+        "P000512",
+        "P000538",
+        "P000539",
+        "P000837"
+      ]
+    }
+  },
+  {
+    "id": "Hospitality",
+    "input": {
+      "award_code": "MA000009",
+      "classification": "Level 1",
+      "work_date": "2026-07-10",
+      "pay_period_start": "2026-07-06",
+      "pay_period_end": "2026-07-12",
+      "covered": 1,
+      "scope_confirmed": 1,
+      "public_holiday": 0,
+      "roster_status": "ordinary",
+      "interval_paid_minutes": 180,
+      "ordinary_minutes_remaining": 30,
+      "prior_overtime_minutes": 0,
+      "all_purpose_allowance_cents_per_hour": 0
+    },
+    "expected": {
+      "status": "payable",
+      "total_cents": 10576,
+      "band_minutes": [
+        120,
+        30
+      ],
+      "evidence_blocks": [
+        "P000874",
+        "P000885",
+        "P000886",
+        "P001557"
+      ]
+    }
+  }
+]

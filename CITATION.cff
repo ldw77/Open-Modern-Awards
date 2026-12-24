@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it."
+title: "Open Modern Awards"
+abstract: "Open-source tools for reading Australian modern awards and testing pay rules, with every result traced to its clause. Experimental; not pay advice."
+type: software
+license: Apache-2.0
+authors:
+  - family-names: Wagner
+    given-names: Liam
